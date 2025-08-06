@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicineves - A sua loja de bicicletas em Santa Maria da Feira</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; background-color: #f1f1f1; color: #333; }
+        .font-display { font-family: 'Roboto Condensed', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://placehold.co/1920x1080/ff7043/ffffff?text=Ciclismo+de+Estrada');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-primary { background-color: #ff5722; color: white; }
+        .btn-primary:hover { background-color: #e64a19; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="home" class="hero-bg h-[65vh] flex items-center justify-center text-center p-4 text-white">
+        <div>
+            <h1 class="font-display text-5xl md:text-8xl uppercase tracking-wider">Bicineves</h1>
+            <p class="mt-2 text-xl md:text-2xl max-w-2xl">A sua paixão pelo ciclismo começa aqui.</p>
+            <a href="#produtos" class="mt-8 inline-block btn-primary font-bold py-3 px-10 rounded-sm uppercase text-lg transition duration-300 transform hover:scale-105">
+                Ver Bicicletas
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="produtos" class="py-16 md:py-24">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">BICICLETAS EM DESTAQUE</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://placehold.co/600x400/ff8a65/ffffff?text=Bicicleta+de+Montanha" alt="Bicicleta de Montanha" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl mb-2 text-gray-900">BTT / Montanha</h3>
+                            <p>Modelos robustos e ágeis para conquistar qualquer trilho.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://placehold.co/600x400/ff7043/ffffff?text=Bicicleta+de+Estrada" alt="Bicicleta de Estrada" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl mb-2 text-gray-900">Estrada</h3>
+                            <p>Leveza e velocidade para devorar quilómetros no asfalto.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <img src="https://placehold.co/600x400/ffa726/ffffff?text=Bicicleta+Urbana" alt="Bicicleta Urbana" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="font-display text-2xl mb-2 text-gray-900">Urbanas / Lazer</h3>
+                            <p>O conforto e estilo ideais para as suas deslocações diárias.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="oficina" class="py-16 md:py-24 bg-gray-800 text-white">
+            <div class="max-w-4xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                 <div class="md:w-1/2">
+                    <img src="https://placehold.co/500x600/555/ffffff?text=Oficina+de+Repara%C3%A7%C3%A3o" alt="Oficina de bicicletas" class="rounded-lg shadow-lg w-full h-full object-cover">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="font-display text-3xl md:text-4xl mb-4">OFICINA ESPECIALIZADA</h2>
+                    <p class="text-lg leading-relaxed mb-4">
+                        A sua bicicleta está em boas mãos. A nossa oficina oferece um serviço completo de reparações, manutenções e upgrades para todo o tipo de bicicletas. Confie na nossa experiência para manter a sua máquina sempre a 100%.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contactos" class="py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-800 mb-4">VISITE A NOSSA LOJA</h2>
+                <p class="text-lg mb-8">Venha conversar connosco, ver os novos modelos e equipar-se a rigor.</p>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-left inline-block">
+                    <p class="flex items-center mb-3"><i data-feather="map-pin" class="w-5 h-5 mr-3 text-orange-600"></i>Rua Dr. José Correia de Sá 47, Santa Maria da Feira</p>
+                    <p class="flex items-center mb-3"><i data-feather="mail" class="w-5 h-5 mr-3 text-orange-600"></i>bicineves@gmail.com</p>
+                    <p class="flex items-center"><i data-feather="phone" class="w-5 h-5 mr-3 text-orange-600"></i>256 360 162</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white text-center py-6">
+        <p>&copy; <span id="year"></span> Bicineves. Criado por João Rodrigues.</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
